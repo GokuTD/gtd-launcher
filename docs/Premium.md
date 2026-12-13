@@ -24,7 +24,6 @@ The plugin and setup app are sold separately. The plugin has its own €7 Premiu
 - **Reconciliation**: the app queries Play Billing on every launch. If Play says "owned" → Premium activates. If Play says "not owned" → Premium deactivates. This means:
   - Reinstall on a new device → Premium restores automatically (same Google account)
   - Refund via Play Store → Premium deactivates on next launch
-  - Sideloaded APK + Play purchase → Premium still activates (signature matches)
 
 ## Refunds
 

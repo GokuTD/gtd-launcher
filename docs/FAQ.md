@@ -46,10 +46,6 @@ The plugin is Emby-specific. Jellyfin support is on the roadmap but not yet ship
 
 Yes. Play Billing reconciles purchases across devices using your Google account.
 
-### What if I sideload the APK from GitHub Releases?
-
-Same APK. It runs in **free mode** until you purchase Premium via Google Play. After purchase, Play Billing recognises the purchase even on sideloaded APKs (same package + signature) and unlocks the full feature set.
-
 ### Refund policy?
 
 Standard Google Play 48-hour refund window.

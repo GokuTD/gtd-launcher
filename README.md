@@ -7,36 +7,64 @@
 A polished, fully customisable Android TV launcher. Native channels, themes, glass UI, focused-card glow, accent colours, per-app icons, multi-button remote remap, cloud backup. **Ad-free. No telemetry. No account.**
 
 <p align="center">
-  <a href="#"><img alt="Google Play" src="https://img.shields.io/badge/Google_Play-coming_soon-orange.svg"></a>
+  <a href="#become-a-tester"><img alt="Join the beta" src="https://img.shields.io/badge/Google_Play-join_the_beta-brightgreen.svg"></a>
   <a href="https://gokutd.github.io/gtd-policy/"><img alt="Privacy Policy" src="https://img.shields.io/badge/Privacy-Policy-blue.svg"></a>
   <a href="#premium-features"><img alt="Premium" src="https://img.shields.io/badge/Premium-€7_one--time-gold.svg"></a>
-  <a href="https://github.com/GokuTD/gtd-launcher/releases"><img alt="Latest release" src="https://img.shields.io/github/v/release/GokuTD/gtd-launcher?include_prereleases&label=APK"></a>
+  <a href="https://groups.google.com/g/gtd-tv-testers"><img alt="Testers group" src="https://img.shields.io/badge/Testers-join_the_group-blue.svg"></a>
 </p>
 
-> Built by **GTD TV Studio**. Companion plugin: [GTD Plugin for Emby](https://github.com/GokuTD/gtd-plugin) · Mobile setup helper: [GTD Setup](#mobile-companion).
+> Built by **GTD TV Studio**. Companion plugin: [GTD Plugin for Emby](https://github.com/GokuTD/gtd-plugin).
+
+## Watch it in action
+
+<p align="center">
+  <a href="https://youtu.be/6emCqsj0Jl4"><img src="https://img.youtube.com/vi/6emCqsj0Jl4/maxresdefault.jpg" alt="Watch the video" width="80%"></a>
+</p>
+
+## Become a tester
+
+GTD is in **closed beta on Google Play**. Testers get every update first and, when the app launches, **Premium for free** as a thank-you. To join:
+
+1. **Join the testers group** with the Google account you use on your TV: [gtd-tv-testers@googlegroups.com](https://groups.google.com/g/gtd-tv-testers) (one click).
+2. **Accept the invitation** on Google Play: [GTD Launcher](https://play.google.com/apps/testing/com.gtd.tv.launcher) · [GTD Plugin for Emby](https://play.google.com/apps/testing/com.gtd.tv.plugin)
+3. **Install from Google Play on your TV** and keep it for at least **14 days** (Google needs that to approve the public launch).
+
+If Play says the app is not available, wait 10 minutes after joining the group and try again.
 
 ## Screenshots
 
 <table>
   <tr>
-    <td><img src="screenshots/01_home.png" alt="Home with channels"></td>
-    <td><img src="screenshots/02_menu.png" alt="Glass menu"></td>
-    <td><img src="screenshots/03_appearance.png" alt="Appearance settings"></td>
+    <td><img src="screenshots/launcher_1.png" alt="A home screen made for movie lovers"></td>
+    <td><img src="screenshots/launcher_2.png" alt="Everything one button away"></td>
   </tr>
   <tr>
-    <td align="center"><sub>Home with native channels</sub></td>
-    <td align="center"><sub>Glass-style side menu</sub></td>
-    <td align="center"><sub>Appearance &amp; glass customisation</sub></td>
+    <td align="center"><sub>A home screen made for movie lovers</sub></td>
+    <td align="center"><sub>Everything one button away</sub></td>
   </tr>
   <tr>
-    <td><img src="screenshots/04_search.png" alt="Universal search"></td>
-    <td><img src="screenshots/05_wallpaper.png" alt="Animated GL wallpaper"></td>
-    <td><img src="screenshots/06_channels.png" alt="Channels and categories"></td>
+    <td><img src="screenshots/launcher_3.png" alt="Glass menus, your way"></td>
+    <td><img src="screenshots/launcher_4.png" alt="Cards just the way you like"></td>
   </tr>
   <tr>
-    <td align="center"><sub>Universal search</sub></td>
-    <td align="center"><sub>Animated GL wallpapers</sub></td>
-    <td align="center"><sub>Channels &amp; categories</sub></td>
+    <td align="center"><sub>Glass menus, your way</sub></td>
+    <td align="center"><sub>Cards just the way you like</sub></td>
+  </tr>
+  <tr>
+    <td><img src="screenshots/launcher_5.png" alt="Your remote, your shortcuts"></td>
+    <td><img src="screenshots/launcher_6.png" alt="Never lose your setup"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Your remote, your shortcuts</sub></td>
+    <td align="center"><sub>Never lose your setup</sub></td>
+  </tr>
+  <tr>
+    <td><img src="screenshots/launcher_7.png" alt="A smart idle mode"></td>
+    <td><img src="screenshots/launcher_8.png" alt="Switch inputs in a tap"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>A smart idle mode</sub></td>
+    <td align="center"><sub>Switch inputs in a tap</sub></td>
   </tr>
 </table>
 
@@ -88,7 +116,7 @@ No subscription. No recurring charges. Reinstall and Premium restores from your 
 
 ## The GTD ecosystem
 
-GTD Launcher is the core product, and it works on its own. Two optional companions extend it for power users:
+GTD Launcher is the core product, and it works on its own. An optional companion extends it for Emby users:
 
 ### 🧩 [GTD Plugin for Emby](https://github.com/GokuTD/gtd-plugin) — Android TV
 
@@ -103,21 +131,9 @@ Adds everything that connects the launcher to your media stack:
 
 Free to install. Premium (€7 one-time, separate from the launcher) opens up the full theme catalog and the custom theme editor.
 
-### 📱 GTD Setup — phone companion
-
-Pair your phone with the launcher by scanning a QR code shown on the TV setup wizard, then push your Emby login, IP addresses and API keys without typing them with the remote. Permanently free, no IAP. Coming soon to Google Play.
-
-<p align="center">
-  <img src=".assets/feature_setup.png" alt="GTD Setup" width="80%">
-</p>
-
-Setup screenshots: [`screenshots-setup/`](./screenshots-setup).
-
 ## Documentation
 
 - 📖 [FAQ](docs/FAQ.md) — most-asked questions
-- 🛠️ [Sideload guide](docs/Sideload-Guide.md) — install without Play Store
-- 📱 [Pairing with GTD Setup](docs/Pairing-Guide.md) — phone-to-TV setup
 - 🐛 [Troubleshooting](docs/Troubleshooting.md) — common issues
 - 💳 [Premium & Billing](docs/Premium.md) — what €7 unlocks
 
@@ -125,24 +141,10 @@ Setup screenshots: [`screenshots-setup/`](./screenshots-setup).
 
 ## Install
 
-### Google Play Store
+GTD Launcher is installed **only from Google Play** (closed beta for now — see [Become a tester](#become-a-tester)).
 
-[![Get it on Google Play](https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png)](https://play.google.com/store/apps/details?id=com.gtd.tv.launcher)
-
-> 🟡 Pending Play Store approval. Status will be linked here as soon as the listing goes live.
-
-### Sideload (free APK)
-
-1. Download the latest `GTDLauncher-release.apk` from [Releases](https://github.com/GokuTD/gtd-launcher/releases).
-2. Allow unknown sources on your TV: Settings → Security → Unknown apps.
-3. Install via [Solid Explorer](https://play.google.com/store/apps/details?id=pl.solidexplorer2) / [X-plore](https://play.google.com/store/apps/details?id=com.lonelycatgames.Xplore) / `adb install GTDLauncher-release.apk`.
-4. Set as Home: Settings → Apps → Default apps → Home app.
-
-The sideloaded APK runs in **free mode** until you purchase Premium via Google Play (the in-app purchase reconciles via the Play Billing client and unlocks the full feature set).
-
-### Mobile companion
-
-For easier setup (Emby login, API keys, IP addresses) install **GTD Setup** on your phone — paired by QR code from the launcher's setup wizard. Free, no IAP — coming soon to Google Play.
+1. Join the beta and install it from Google Play on your TV.
+2. Set it as Home: Settings → Apps → Default apps → Home app.
 
 ---
 
@@ -152,7 +154,7 @@ For easier setup (Emby login, API keys, IP addresses) install **GTD Setup** on y
 - **Email** → gokukinto@gmail.com
 - **Privacy Policy** → https://gokutd.github.io/gtd-policy/
 
-This repository hosts the public-facing README, screenshots, releases and issue tracker. The application source is closed; the repo contains no code.
+This repository hosts the public-facing README, screenshots and issue tracker. The application source is closed; the repo contains no code.
 
 ---
 

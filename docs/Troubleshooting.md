@@ -71,20 +71,6 @@ Should be fixed in v1.0+ (we cancel the deferred reset in onPause). If you still
 adb logcat -d -t 500 | grep -E "MainActivity|FocusDebug|restoreFocus"
 ```
 
-## Setup app (phone)
-
-### "Waiting for TV approval" never completes
-
-Look at the TV — there's a "Allow Network debugging?" dialog waiting for your input. Tick "Always allow from this computer" and accept.
-
-### QR scanner refuses to open
-
-The first time, Android may prompt for camera. Allow it.
-
-### Phone says paired but launcher acts unchanged
-
-Force-stop the launcher (Android settings → Apps → GTD Launcher → Force stop) and reopen — pairing changes are picked up on cold start.
-
 ## Still stuck?
 
 [Open an issue](https://github.com/GokuTD/gtd-launcher/issues/new/choose) with:
